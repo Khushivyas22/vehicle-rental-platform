@@ -1,5 +1,5 @@
 ﻿# Vehicle Rental Platform
-
+Live Demo (Preview Mode):https://vehicle-rental-app-beta.vercel.app/
 A full-stack **Vehicle Rental Management** platform built with **8 Spring Boot microservices** (Netflix Eureka, OpenFeign, MySQL) and a **React 19 + TypeScript** console frontend (`rental-frontend`).
 
 ---
