@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/* indigo-* is the accent scale (orange). slate-* and surface flip in dark mode. */
+@theme {
+  --color-road-950: #07090d;
+  --color-road-900: #0d1117;
+  --color-plate: #ff7a1a;
+  --color-surface: #ffffff;
+  --color-indigo-50: #fff1e7;
+  --color-indigo-200: #fed7aa;
+  --color-indigo-300: #fdba74;
+  --color-indigo-600: #c2410c;
+  --color-indigo-700: #9a3412;
+  --font-display: "Segoe UI Variable Display", Bahnschrift, system-ui, sans-serif;
+}
+
+[data-theme="dark"] {
+  --color-surface: #11161f;
+  --color-slate-50: #07090d;
+  --color-slate-100: #1b222e;
+  --color-slate-200: #252d3b;
+  --color-slate-300: #374154;
+  --color-slate-500: #94a0b4;
+  --color-slate-600: #aeb8c9;
+  --color-slate-700: #cbd3e0;
+  --color-slate-900: #eef1f6;
+  --color-indigo-50: #2b1a10;
+  --color-indigo-700: #ffa45c;
+  --color-red-700: #f87171;
+  color-scheme: dark;
+}
+
+body { @apply bg-slate-50 text-slate-900 antialiased; font-family: "Segoe UI", system-ui, sans-serif; }
+h1, h2, h3 { font-family: var(--font-display); }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+:focus-visible { outline: 3px solid var(--color-plate); outline-offset: 2px; }
+@media print {
+  body * { visibility: hidden; }
+  .printable, .printable * { visibility: visible; color: #000; }
+  .printable { position: absolute; inset: 0; }
+}
+.lane { animation: lane 0.9s linear infinite; }
+.drive { animation: drive 1.6s ease-in-out infinite; }
+@keyframes lane { to { stroke-dashoffset: -52; } }
+@keyframes drive { 50% { transform: translateY(-2px); } }
+@media (prefers-reduced-motion: reduce) { .lane, .drive { animation: none; } }

@@ -1,0 +1,24 @@
+﻿# Frontend
+node_modules/
+*/node_modules/
+dist/
+*/dist/
+.env
+.env.local
+*.log
+
+# Spring Boot / Maven
+*/target/
+target/
+*.jar
+*.war
+
+# IDE & OS
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+*.iml
+Thumbs.db
+.DS_Store
